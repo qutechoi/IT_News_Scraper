@@ -1,0 +1,111 @@
+{
+  "data": {
+    "user": {
+      "result": {
+        "__typename": "User",
+        "timeline_v2": {
+          "timeline": {
+            "instructions": [
+              {
+                "type": "TimelinePinEntry",
+                "entry": {
+                  "entryId": "tweet-pinned-1",
+                  "content": {
+                    "itemContent": {
+                      "tweet_results": {
+                        "result": {
+                          "__typename": "Tweet",
+                          "rest_id": "1111",
+                          "core": {"user_results": {"result": {"core": {"screen_name": "karpathy"}}}},
+                          "legacy": {
+                            "full_text": "Pinned tweet about neural networks",
+                            "created_at": "Mon Jun 01 09:00:00 +0000 2026",
+                            "favorite_count": 500,
+                            "retweet_count": 100,
+                            "reply_count": 20,
+                            "lang": "en"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "TimelineAddEntries",
+                "entries": [
+                  {
+                    "entryId": "tweet-1234567890",
+                    "content": {
+                      "entryType": "TimelineTimelineItem",
+                      "itemContent": {
+                        "itemType": "TimelineTweet",
+                        "tweet_results": {
+                          "result": {
+                            "__typename": "TweetWithVisibilityResults",
+                            "tweet": {
+                              "rest_id": "1234567890",
+                              "core": {"user_results": {"result": {"core": {"screen_name": "karpathy"}}}},
+                              "views": {"count": "50000"},
+                              "legacy": {
+                                "full_text": "New LLM paper on arxiv about transformers and inference https://t.co/x",
+                                "created_at": "Wed Jul 01 12:00:00 +0000 2026",
+                                "favorite_count": 1200,
+                                "retweet_count": 300,
+                                "reply_count": 45,
+                                "lang": "en",
+                                "entities": {
+                                  "urls": [{"expanded_url": "https://arxiv.org/abs/2607.001"}]
+                                },
+                                "extended_entities": {
+                                  "media": [
+                                    {
+                                      "media_url_https": "https://pbs.twimg.com/media/abc.jpg",
+                                      "type": "photo",
+                                      "original_info": {"width": 1200, "height": 800}
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "entryId": "tweet-reply-999",
+                    "content": {
+                      "itemContent": {
+                        "tweet_results": {
+                          "result": {
+                            "__typename": "Tweet",
+                            "rest_id": "999",
+                            "core": {"user_results": {"result": {"core": {"screen_name": "karpathy"}}}},
+                            "legacy": {
+                              "full_text": "a reply to someone",
+                              "created_at": "Tue Jun 30 10:00:00 +0000 2026",
+                              "favorite_count": 5,
+                              "retweet_count": 0,
+                              "reply_count": 1,
+                              "lang": "en",
+                              "in_reply_to_status_id_str": "888"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "entryId": "cursor-bottom-1",
+                    "content": {"entryType": "TimelineTimelineCursor"}
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

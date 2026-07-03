@@ -1,0 +1,3513 @@
+{
+  "feed": [
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mprkgvt6hc2x",
+        "cid": "bafyreiap4qam4will2tn6xcej4rjhqnewlg6l3k7frfh6mcdru6axjbudy",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-07-03T22:03:54.264Z",
+          "embed": {
+            "$type": "app.bsky.embed.recordWithMedia",
+            "media": {
+              "$type": "app.bsky.embed.video",
+              "aspectRatio": {
+                "height": 870,
+                "width": 1294
+              },
+              "presentation": "default",
+              "video": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreigmswxo4edetbmksudjvusfqtpuuf5bdjoc46jilbizqce6fc3aa4"
+                },
+                "mimeType": "video/mp4",
+                "size": 9130300
+              }
+            },
+            "record": {
+              "$type": "app.bsky.embed.record",
+              "record": {
+                "cid": "bafyreiawopemvmno5lylqioxygqud2ayc7rwcpjydxpvqvm5h7yf65scle",
+                "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpoo7x4mhk2x"
+              }
+            }
+          },
+          "facets": [
+            {
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://swapshot-arena.netlify.app/"
+                }
+              ],
+              "index": {
+                "byteEnd": 287,
+                "byteStart": 261
+              }
+            }
+          ],
+          "langs": [
+            "en"
+          ],
+          "text": "I kept asking Claude Fable to make the game \"more AAA\" over and over again. The results are... interesting.\n\nIn Claude's view, AAA meant upgrading graphics, boss fights & new mechanics, adding custom sounds and soundtracks until it reached the limits of WebGL. swapshot-arena.netlify.app"
+        },
+        "embed": {
+          "media": {
+            "cid": "bafkreigmswxo4edetbmksudjvusfqtpuuf5bdjoc46jilbizqce6fc3aa4",
+            "playlist": "https://video.bsky.app/watch/did%3Aplc%3Aflxq4uyjfotciovpw3x3fxnu/bafkreigmswxo4edetbmksudjvusfqtpuuf5bdjoc46jilbizqce6fc3aa4/playlist.m3u8",
+            "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Aflxq4uyjfotciovpw3x3fxnu/bafkreigmswxo4edetbmksudjvusfqtpuuf5bdjoc46jilbizqce6fc3aa4/thumbnail.jpg",
+            "aspectRatio": {
+              "height": 870,
+              "width": 1294
+            },
+            "presentation": "default",
+            "$type": "app.bsky.embed.video#view"
+          },
+          "record": {
+            "record": {
+              "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpoo7x4mhk2x",
+              "cid": "bafyreiawopemvmno5lylqioxygqud2ayc7rwcpjydxpvqvm5h7yf65scle",
+              "author": {
+                "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+                "handle": "emollick.bsky.social",
+                "displayName": "Ethan Mollick",
+                "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+                "associated": {
+                  "chat": {
+                    "allowIncoming": "none"
+                  },
+                  "activitySubscription": {
+                    "allowSubscriptions": "followers"
+                  }
+                },
+                "labels": [],
+                "createdAt": "2024-09-07T14:28:46.419Z"
+              },
+              "value": {
+                "$type": "app.bsky.feed.post",
+                "createdAt": "2026-07-02T18:33:36.494Z",
+                "embed": {
+                  "$type": "app.bsky.embed.video",
+                  "aspectRatio": {
+                    "height": 954,
+                    "width": 1318
+                  },
+                  "presentation": "default",
+                  "video": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreibrif446yiaingmqpicvb42y3yj5z2xwwlesenayvsogx6pfmp55u"
+                    },
+                    "mimeType": "video/mp4",
+                    "size": 6106064
+                  }
+                },
+                "facets": [
+                  {
+                    "features": [
+                      {
+                        "$type": "app.bsky.richtext.facet#link",
+                        "uri": "https://swapshot-void.netlify.app"
+                      }
+                    ],
+                    "index": {
+                      "byteEnd": 233,
+                      "byteStart": 208
+                    }
+                  }
+                ],
+                "langs": [
+                  "en"
+                ],
+                "text": "Fable: \"download Unity and set up its MCP.\" Done.\n\n\"Now I want you to build a game that is a unique twist on a FPS. You want the player to say \"wow\" & \"so clever\" and to enjoy the core gameplay loop\"\n\nWebGL: swapshot-void.netlify.app\n\n* It had no assets so the graphics are procedurally generated"
+              },
+              "labels": [],
+              "likeCount": 94,
+              "replyCount": 9,
+              "repostCount": 11,
+              "quoteCount": 3,
+              "indexedAt": "2026-07-02T18:33:37.430Z",
+              "embeds": [
+                {
+                  "cid": "bafkreibrif446yiaingmqpicvb42y3yj5z2xwwlesenayvsogx6pfmp55u",
+                  "playlist": "https://video.bsky.app/watch/did%3Aplc%3Aflxq4uyjfotciovpw3x3fxnu/bafkreibrif446yiaingmqpicvb42y3yj5z2xwwlesenayvsogx6pfmp55u/playlist.m3u8",
+                  "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Aflxq4uyjfotciovpw3x3fxnu/bafkreibrif446yiaingmqpicvb42y3yj5z2xwwlesenayvsogx6pfmp55u/thumbnail.jpg",
+                  "aspectRatio": {
+                    "height": 954,
+                    "width": 1318
+                  },
+                  "presentation": "default",
+                  "$type": "app.bsky.embed.video#view"
+                }
+              ],
+              "$type": "app.bsky.embed.record#viewRecord"
+            }
+          },
+          "$type": "app.bsky.embed.recordWithMedia#view"
+        },
+        "bookmarkCount": 3,
+        "replyCount": 0,
+        "repostCount": 2,
+        "likeCount": 6,
+        "quoteCount": 1,
+        "indexedAt": "2026-07-03T22:03:55.125Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpporntkhk2x",
+        "cid": "bafyreihfob5jki46osjhpzu63yhvfjsref6dena5kkkb2nk6jz4ld2ylla",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-07-03T04:16:10.479Z",
+          "langs": [
+            "en"
+          ],
+          "text": "While it is obviously true that not having verifiable domains makes training models in those spaces difficult... it is also true that models are also getting much better at non-verifiable domains. The frontier is jagged, but less so than I'd have expected from verifiability alone"
+        },
+        "bookmarkCount": 4,
+        "replyCount": 6,
+        "repostCount": 1,
+        "likeCount": 45,
+        "quoteCount": 0,
+        "indexedAt": "2026-07-03T04:16:10.324Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mppkcjmgys2x",
+        "cid": "bafyreicxz5gocsimifwbq3yigajgcaer3f2at6xpoy6ckgit3h3bpiiiym",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-07-03T02:56:07.768Z",
+          "langs": [
+            "en"
+          ],
+          "reply": {
+            "parent": {
+              "cid": "bafyreigrxsqq34natv42fdtkplcvoeg2iyhgmg3oqiiaiwrvm34afgdmvu",
+              "uri": "at://did:plc:e7xoajroagoilvsws4bmyflx/app.bsky.feed.post/3mppkbhdhic26"
+            },
+            "root": {
+              "cid": "bafyreifuyuz3mlduhlct4dxctolwkzmub55z4b4vc2bg5gta73f7afvfvy",
+              "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mppjxrmoxc2x"
+            }
+          },
+          "text": "Apparently?"
+        },
+        "bookmarkCount": 0,
+        "replyCount": 0,
+        "repostCount": 0,
+        "likeCount": 3,
+        "quoteCount": 0,
+        "indexedAt": "2026-07-03T02:56:07.822Z",
+        "labels": []
+      },
+      "reply": {
+        "root": {
+          "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mppjxrmoxc2x",
+          "cid": "bafyreifuyuz3mlduhlct4dxctolwkzmub55z4b4vc2bg5gta73f7afvfvy",
+          "author": {
+            "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+            "handle": "emollick.bsky.social",
+            "displayName": "Ethan Mollick",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2024-09-07T14:28:46.419Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-07-03T02:50:07.065Z",
+            "embed": {
+              "$type": "app.bsky.embed.external",
+              "external": {
+                "description": "YouTube video by Ethan Mollick",
+                "thumb": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreif4xdllfcuqqfpzkiz27vvkpva7ldiplcvrab3ina52nczk7aeqli"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 34882
+                },
+                "title": "Fable makes \"Last and First Men\"",
+                "uri": "https://youtu.be/YIIp7Bg1yqU"
+              }
+            },
+            "facets": [
+              {
+                "features": [
+                  {
+                    "$type": "app.bsky.richtext.facet#link",
+                    "uri": "https://youtu.be/YIIp7Bg1yqU"
+                  }
+                ],
+                "index": {
+                  "byteEnd": 300,
+                  "byteStart": 280
+                }
+              }
+            ],
+            "langs": [
+              "en"
+            ],
+            "text": "Fable: \"Last and First Men is out of copyright. I want you to make a movie that features a reading of it with appropriate mixes of animation and images using access to the APIs you have (elevenlabs, hugging face). Give me the first 10-15 minutes, ending at an appropriate break\"  youtu.be/YIIp7Bg1yqU"
+          },
+          "embed": {
+            "external": {
+              "uri": "https://youtu.be/YIIp7Bg1yqU",
+              "title": "Fable makes \"Last and First Men\"",
+              "description": "YouTube video by Ethan Mollick",
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreif4xdllfcuqqfpzkiz27vvkpva7ldiplcvrab3ina52nczk7aeqli"
+            },
+            "$type": "app.bsky.embed.external#view"
+          },
+          "bookmarkCount": 11,
+          "replyCount": 6,
+          "repostCount": 5,
+          "likeCount": 62,
+          "quoteCount": 0,
+          "indexedAt": "2026-07-03T02:50:08.122Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        },
+        "parent": {
+          "uri": "at://did:plc:e7xoajroagoilvsws4bmyflx/app.bsky.feed.post/3mppkbhdhic26",
+          "cid": "bafyreigrxsqq34natv42fdtkplcvoeg2iyhgmg3oqiiaiwrvm34afgdmvu",
+          "author": {
+            "did": "did:plc:e7xoajroagoilvsws4bmyflx",
+            "handle": "celsoguarei.bsky.social",
+            "displayName": "ᑕEᒪᔕO🖍",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7xoajroagoilvsws4bmyflx/bafkreibyo6bu42u46i2fjbb6eyvdmt73xrgr5dkv74excxb7zdcfxbnykm",
+            "associated": {
+              "chat": {
+                "allowIncoming": "all"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2024-06-10T11:30:05.981Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-07-03T02:55:31.822Z",
+            "langs": [
+              "en"
+            ],
+            "reply": {
+              "parent": {
+                "cid": "bafyreifuyuz3mlduhlct4dxctolwkzmub55z4b4vc2bg5gta73f7afvfvy",
+                "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mppjxrmoxc2x"
+              },
+              "root": {
+                "cid": "bafyreifuyuz3mlduhlct4dxctolwkzmub55z4b4vc2bg5gta73f7afvfvy",
+                "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mppjxrmoxc2x"
+              }
+            },
+            "text": "I didn't know that Fable was also capable of generating movies!"
+          },
+          "bookmarkCount": 0,
+          "replyCount": 2,
+          "repostCount": 0,
+          "likeCount": 4,
+          "quoteCount": 0,
+          "indexedAt": "2026-07-03T02:55:33.721Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        },
+        "grandparentAuthor": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        }
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mppjxrmoxc2x",
+        "cid": "bafyreifuyuz3mlduhlct4dxctolwkzmub55z4b4vc2bg5gta73f7afvfvy",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-07-03T02:50:07.065Z",
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "description": "YouTube video by Ethan Mollick",
+              "thumb": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreif4xdllfcuqqfpzkiz27vvkpva7ldiplcvrab3ina52nczk7aeqli"
+                },
+                "mimeType": "image/jpeg",
+                "size": 34882
+              },
+              "title": "Fable makes \"Last and First Men\"",
+              "uri": "https://youtu.be/YIIp7Bg1yqU"
+            }
+          },
+          "facets": [
+            {
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://youtu.be/YIIp7Bg1yqU"
+                }
+              ],
+              "index": {
+                "byteEnd": 300,
+                "byteStart": 280
+              }
+            }
+          ],
+          "langs": [
+            "en"
+          ],
+          "text": "Fable: \"Last and First Men is out of copyright. I want you to make a movie that features a reading of it with appropriate mixes of animation and images using access to the APIs you have (elevenlabs, hugging face). Give me the first 10-15 minutes, ending at an appropriate break\"  youtu.be/YIIp7Bg1yqU"
+        },
+        "embed": {
+          "external": {
+            "uri": "https://youtu.be/YIIp7Bg1yqU",
+            "title": "Fable makes \"Last and First Men\"",
+            "description": "YouTube video by Ethan Mollick",
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreif4xdllfcuqqfpzkiz27vvkpva7ldiplcvrab3ina52nczk7aeqli"
+          },
+          "$type": "app.bsky.embed.external#view"
+        },
+        "bookmarkCount": 11,
+        "replyCount": 6,
+        "repostCount": 5,
+        "likeCount": 62,
+        "quoteCount": 0,
+        "indexedAt": "2026-07-03T02:50:08.122Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpp526frms2x",
+        "cid": "bafyreicfiwbadolqhczd7z2djt4pftvdolij5uwea2kl3ciz4kpjyzejky",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-07-02T22:58:48.936Z",
+          "langs": [
+            "en"
+          ],
+          "reply": {
+            "parent": {
+              "cid": "bafyreihuamtiptnlyk6otkcixc3kigvr5f32duipqal437ikz4zr5xwrgu",
+              "uri": "at://did:plc:gv3ejgkvpsrscunwwiubuv2d/app.bsky.feed.post/3mpp3spfbis2q"
+            },
+            "root": {
+              "cid": "bafyreicw3lpodr2sampf43hvndh4vzht6zk4gab4cri22h4y2jei6oslau",
+              "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpogvxyrw22x"
+            }
+          },
+          "text": "These are great, thanks"
+        },
+        "bookmarkCount": 0,
+        "replyCount": 0,
+        "repostCount": 0,
+        "likeCount": 1,
+        "quoteCount": 0,
+        "indexedAt": "2026-07-02T22:58:49.125Z",
+        "labels": []
+      },
+      "reply": {
+        "root": {
+          "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpogvxyrw22x",
+          "cid": "bafyreicw3lpodr2sampf43hvndh4vzht6zk4gab4cri22h4y2jei6oslau",
+          "author": {
+            "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+            "handle": "emollick.bsky.social",
+            "displayName": "Ethan Mollick",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2024-09-07T14:28:46.419Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-07-02T16:22:45.680Z",
+            "embed": {
+              "$type": "app.bsky.embed.images",
+              "images": [
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 1496,
+                    "width": 1118
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreifg2iajznqhkt4brpzffxhvk3bu3uf6qh6lqdyn7grhxrbnaeznii"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 625236
+                  }
+                },
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 1212,
+                    "width": 1463
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreicbepuwbfppwjse6w2sioizo7menbevtlvrqliwtji24uhqiztld4"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 955335
+                  }
+                }
+              ]
+            },
+            "langs": [
+              "en"
+            ],
+            "text": "You really need your own benchmarks. If you are translating hieroglyphics, use Gemini 3.5 Flash. If you are running a vending machine use Opus 4.8. \n\n(This is one reason why I am skeptical of just swapping out models to optimize costs or generic benchmarks without testing first)"
+          },
+          "embed": {
+            "images": [
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreifg2iajznqhkt4brpzffxhvk3bu3uf6qh6lqdyn7grhxrbnaeznii",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreifg2iajznqhkt4brpzffxhvk3bu3uf6qh6lqdyn7grhxrbnaeznii",
+                "alt": "",
+                "aspectRatio": {
+                  "height": 1496,
+                  "width": 1118
+                }
+              },
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreicbepuwbfppwjse6w2sioizo7menbevtlvrqliwtji24uhqiztld4",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreicbepuwbfppwjse6w2sioizo7menbevtlvrqliwtji24uhqiztld4",
+                "alt": "",
+                "aspectRatio": {
+                  "height": 1212,
+                  "width": 1463
+                }
+              }
+            ],
+            "$type": "app.bsky.embed.images#view"
+          },
+          "bookmarkCount": 10,
+          "replyCount": 4,
+          "repostCount": 7,
+          "likeCount": 102,
+          "quoteCount": 2,
+          "indexedAt": "2026-07-02T16:22:48.521Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        },
+        "parent": {
+          "uri": "at://did:plc:gv3ejgkvpsrscunwwiubuv2d/app.bsky.feed.post/3mpp3spfbis2q",
+          "cid": "bafyreihuamtiptnlyk6otkcixc3kigvr5f32duipqal437ikz4zr5xwrgu",
+          "author": {
+            "did": "did:plc:gv3ejgkvpsrscunwwiubuv2d",
+            "handle": "fpianz.eurosky.social",
+            "displayName": "Federico Pianzola",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gv3ejgkvpsrscunwwiubuv2d/bafkreicw62msvlbvyzk4dczgjbwkdjq3qfpsdujvrjwt4izl5dod7lo7wy",
+            "associated": {
+              "chat": {
+                "allowIncoming": "all"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2023-11-12T23:09:27.729Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-07-02T22:36:44.568Z",
+            "embed": {
+              "$type": "app.bsky.embed.external",
+              "external": {
+                "description": "",
+                "title": "RISE Humanities Data Benchmark",
+                "uri": "https://rise-services.rise.unibas.ch/benchmarks/"
+              }
+            },
+            "facets": [
+              {
+                "features": [
+                  {
+                    "$type": "app.bsky.richtext.facet#link",
+                    "uri": "https://rise-services.rise.unibas.ch/benchmarks/"
+                  }
+                ],
+                "index": {
+                  "byteEnd": 93,
+                  "byteStart": 53
+                }
+              }
+            ],
+            "langs": [
+              "en"
+            ],
+            "reply": {
+              "parent": {
+                "cid": "bafyreicw3lpodr2sampf43hvndh4vzht6zk4gab4cri22h4y2jei6oslau",
+                "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpogvxyrw22x"
+              },
+              "root": {
+                "cid": "bafyreicw3lpodr2sampf43hvndh4vzht6zk4gab4cri22h4y2jei6oslau",
+                "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpogvxyrw22x"
+              }
+            },
+            "text": "This is a useful collection of Humanities benchmarks rise-services.rise.unibas.ch/benchmarks/"
+          },
+          "embed": {
+            "external": {
+              "uri": "https://rise-services.rise.unibas.ch/benchmarks/",
+              "title": "RISE Humanities Data Benchmark",
+              "description": ""
+            },
+            "$type": "app.bsky.embed.external#view"
+          },
+          "bookmarkCount": 1,
+          "replyCount": 2,
+          "repostCount": 0,
+          "likeCount": 4,
+          "quoteCount": 0,
+          "indexedAt": "2026-07-02T22:36:46.617Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        },
+        "grandparentAuthor": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        }
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpozi6xr2s2x",
+        "cid": "bafyreihdfisux6nowhqu24ev3rehwvnj2sdswjh7wvzhucgi47i3emg4s4",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-07-02T21:55:04.320Z",
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "description": "A chess game where you cannot lose. The chess is real; the only simulation is the engine's confidence. - emollick/grandmaster",
+              "thumb": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreihwbwkikc7y3lqy474pdruxpr3fr74r6ixl3r4ukvmaowebdrucqq"
+                },
+                "mimeType": "image/jpeg",
+                "size": 147921
+              },
+              "title": "GitHub - emollick/grandmaster: A chess game where you cannot lose. The chess is real; the only simulation is the engine's confidence.",
+              "uri": "https://github.com/emollick/grandmaster"
+            }
+          },
+          "facets": [
+            {
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://github.com/emollick/grandmaster"
+                }
+              ],
+              "index": {
+                "byteEnd": 49,
+                "byteStart": 23
+              }
+            }
+          ],
+          "langs": [
+            "en"
+          ],
+          "reply": {
+            "parent": {
+              "cid": "bafyreifbg6dm5v7ujwb2n3k3j6ldfl7jnsvcg72xirf2lqoj2mvi6aps2y",
+              "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpnbgaa2522x"
+            },
+            "root": {
+              "cid": "bafyreigfrhewkesvl2o3hki2ur5bujzecapp37cqee2t6h5mzobycfkyeu",
+              "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpnb6wpqu22x"
+            }
+          },
+          "text": "If you want to modify: github.com/emollick/gra..."
+        },
+        "embed": {
+          "external": {
+            "uri": "https://github.com/emollick/grandmaster",
+            "title": "GitHub - emollick/grandmaster: A chess game where you cannot lose. The chess is real; the only simulation is the engine's confidence.",
+            "description": "A chess game where you cannot lose. The chess is real; the only simulation is the engine's confidence. - emollick/grandmaster",
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreihwbwkikc7y3lqy474pdruxpr3fr74r6ixl3r4ukvmaowebdrucqq"
+          },
+          "$type": "app.bsky.embed.external#view"
+        },
+        "bookmarkCount": 1,
+        "replyCount": 2,
+        "repostCount": 0,
+        "likeCount": 6,
+        "quoteCount": 0,
+        "indexedAt": "2026-07-02T21:55:05.924Z",
+        "labels": []
+      },
+      "reply": {
+        "root": {
+          "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpnb6wpqu22x",
+          "cid": "bafyreigfrhewkesvl2o3hki2ur5bujzecapp37cqee2t6h5mzobycfkyeu",
+          "author": {
+            "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+            "handle": "emollick.bsky.social",
+            "displayName": "Ethan Mollick",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2024-09-07T14:28:46.419Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-07-02T05:07:44.136Z",
+            "embed": {
+              "$type": "app.bsky.embed.images",
+              "images": [
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 914,
+                    "width": 1634
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreigth6czy7aulcb2oauqijq76prscxvd56qi7ednqlo4g6nq6ucnym"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 718365
+                  }
+                },
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 541,
+                    "width": 1264
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreibnk4d2ssbugrrkc4jep7sv6wmjqerezjsrmklt2ilh24obx3apfe"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 361041
+                  }
+                }
+              ]
+            },
+            "facets": [
+              {
+                "features": [
+                  {
+                    "$type": "app.bsky.richtext.facet#link",
+                    "uri": "https://game-seven-chess.netlify.app/"
+                  }
+                ],
+                "index": {
+                  "byteEnd": 291,
+                  "byteStart": 263
+                }
+              }
+            ],
+            "langs": [
+              "en"
+            ],
+            "text": "Fable, one prompt: \"build an elaborate game that makes it feel like I'm a brilliant chess player without knowing anything at all about chess. It should make me feel like a grand master. Feel free to go as meta as you want but the more chess-y the better.\" \n\nFun! game-seven-chess.netlify.app"
+          },
+          "embed": {
+            "images": [
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigth6czy7aulcb2oauqijq76prscxvd56qi7ednqlo4g6nq6ucnym",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigth6czy7aulcb2oauqijq76prscxvd56qi7ednqlo4g6nq6ucnym",
+                "alt": "",
+                "aspectRatio": {
+                  "height": 914,
+                  "width": 1634
+                }
+              },
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreibnk4d2ssbugrrkc4jep7sv6wmjqerezjsrmklt2ilh24obx3apfe",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreibnk4d2ssbugrrkc4jep7sv6wmjqerezjsrmklt2ilh24obx3apfe",
+                "alt": "",
+                "aspectRatio": {
+                  "height": 541,
+                  "width": 1264
+                }
+              }
+            ],
+            "$type": "app.bsky.embed.images#view"
+          },
+          "bookmarkCount": 11,
+          "replyCount": 7,
+          "repostCount": 7,
+          "likeCount": 78,
+          "quoteCount": 1,
+          "indexedAt": "2026-07-02T05:07:45.519Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        },
+        "parent": {
+          "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpnbgaa2522x",
+          "cid": "bafyreifbg6dm5v7ujwb2n3k3j6ldfl7jnsvcg72xirf2lqoj2mvi6aps2y",
+          "author": {
+            "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+            "handle": "emollick.bsky.social",
+            "displayName": "Ethan Mollick",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2024-09-07T14:28:46.419Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-07-02T05:11:48.989Z",
+            "langs": [
+              "en"
+            ],
+            "reply": {
+              "parent": {
+                "cid": "bafyreigfrhewkesvl2o3hki2ur5bujzecapp37cqee2t6h5mzobycfkyeu",
+                "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpnb6wpqu22x"
+              },
+              "root": {
+                "cid": "bafyreigfrhewkesvl2o3hki2ur5bujzecapp37cqee2t6h5mzobycfkyeu",
+                "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpnb6wpqu22x"
+              }
+            },
+            "text": "But yikes does Fable write like a Claude model on overdrive."
+          },
+          "bookmarkCount": 1,
+          "replyCount": 3,
+          "repostCount": 0,
+          "likeCount": 20,
+          "quoteCount": 0,
+          "indexedAt": "2026-07-02T05:11:48.634Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        },
+        "grandparentAuthor": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        }
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpoulroc7k2x",
+        "cid": "bafyreibllub2vcw2cpwuhqrqtp2yv63mvg6nyjutonfzqucuunsnbfw2ou",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-07-02T20:27:35.887Z",
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "description": "",
+              "title": "",
+              "uri": "https://epoch.ai/data-insights/cve-severity-spike"
+            }
+          },
+          "facets": [
+            {
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://epoch.ai/data-insights/cve-severity-spike"
+                }
+              ],
+              "index": {
+                "byteEnd": 30,
+                "byteStart": 6
+              }
+            }
+          ],
+          "langs": [
+            "en"
+          ],
+          "reply": {
+            "parent": {
+              "cid": "bafyreihhhgzz7cr7cjec3atmrxgjv6v5niuhgumnkk25w5hlyks3jvva4y",
+              "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpouhwogx22x"
+            },
+            "root": {
+              "cid": "bafyreihhhgzz7cr7cjec3atmrxgjv6v5niuhgumnkk25w5hlyks3jvva4y",
+              "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpouhwogx22x"
+            }
+          },
+          "text": "More: epoch.ai/data-insight..."
+        },
+        "embed": {
+          "external": {
+            "uri": "https://epoch.ai/data-insights/cve-severity-spike",
+            "title": "",
+            "description": ""
+          },
+          "$type": "app.bsky.embed.external#view"
+        },
+        "bookmarkCount": 1,
+        "replyCount": 0,
+        "repostCount": 1,
+        "likeCount": 19,
+        "quoteCount": 0,
+        "indexedAt": "2026-07-02T20:27:35.930Z",
+        "labels": []
+      },
+      "reply": {
+        "root": {
+          "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpouhwogx22x",
+          "cid": "bafyreihhhgzz7cr7cjec3atmrxgjv6v5niuhgumnkk25w5hlyks3jvva4y",
+          "author": {
+            "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+            "handle": "emollick.bsky.social",
+            "displayName": "Ethan Mollick",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2024-09-07T14:28:46.419Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-07-02T20:25:26.916Z",
+            "embed": {
+              "$type": "app.bsky.embed.images",
+              "images": [
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 1283,
+                    "width": 1026
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreieqmjcp2bxya2oi4ty6xdyr7mxpuiggn3r2tcrzxny5ydwexjd5hi"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 303892
+                  }
+                }
+              ]
+            },
+            "langs": [
+              "en"
+            ],
+            "text": "The concerns about Mythos-class models and cybersecurity were not, in fact, hype.  (As anyone using Fable to do autonomous work has probably recognized)"
+          },
+          "embed": {
+            "images": [
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreieqmjcp2bxya2oi4ty6xdyr7mxpuiggn3r2tcrzxny5ydwexjd5hi",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreieqmjcp2bxya2oi4ty6xdyr7mxpuiggn3r2tcrzxny5ydwexjd5hi",
+                "alt": "",
+                "aspectRatio": {
+                  "height": 1283,
+                  "width": 1026
+                }
+              }
+            ],
+            "$type": "app.bsky.embed.images#view"
+          },
+          "bookmarkCount": 16,
+          "replyCount": 7,
+          "repostCount": 24,
+          "likeCount": 182,
+          "quoteCount": 3,
+          "indexedAt": "2026-07-02T20:25:28.620Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        },
+        "parent": {
+          "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpouhwogx22x",
+          "cid": "bafyreihhhgzz7cr7cjec3atmrxgjv6v5niuhgumnkk25w5hlyks3jvva4y",
+          "author": {
+            "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+            "handle": "emollick.bsky.social",
+            "displayName": "Ethan Mollick",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2024-09-07T14:28:46.419Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-07-02T20:25:26.916Z",
+            "embed": {
+              "$type": "app.bsky.embed.images",
+              "images": [
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 1283,
+                    "width": 1026
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreieqmjcp2bxya2oi4ty6xdyr7mxpuiggn3r2tcrzxny5ydwexjd5hi"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 303892
+                  }
+                }
+              ]
+            },
+            "langs": [
+              "en"
+            ],
+            "text": "The concerns about Mythos-class models and cybersecurity were not, in fact, hype.  (As anyone using Fable to do autonomous work has probably recognized)"
+          },
+          "embed": {
+            "images": [
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreieqmjcp2bxya2oi4ty6xdyr7mxpuiggn3r2tcrzxny5ydwexjd5hi",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreieqmjcp2bxya2oi4ty6xdyr7mxpuiggn3r2tcrzxny5ydwexjd5hi",
+                "alt": "",
+                "aspectRatio": {
+                  "height": 1283,
+                  "width": 1026
+                }
+              }
+            ],
+            "$type": "app.bsky.embed.images#view"
+          },
+          "bookmarkCount": 16,
+          "replyCount": 7,
+          "repostCount": 24,
+          "likeCount": 182,
+          "quoteCount": 3,
+          "indexedAt": "2026-07-02T20:25:28.620Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        }
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpouhwogx22x",
+        "cid": "bafyreihhhgzz7cr7cjec3atmrxgjv6v5niuhgumnkk25w5hlyks3jvva4y",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-07-02T20:25:26.916Z",
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "alt": "",
+                "aspectRatio": {
+                  "height": 1283,
+                  "width": 1026
+                },
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreieqmjcp2bxya2oi4ty6xdyr7mxpuiggn3r2tcrzxny5ydwexjd5hi"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 303892
+                }
+              }
+            ]
+          },
+          "langs": [
+            "en"
+          ],
+          "text": "The concerns about Mythos-class models and cybersecurity were not, in fact, hype.  (As anyone using Fable to do autonomous work has probably recognized)"
+        },
+        "embed": {
+          "images": [
+            {
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreieqmjcp2bxya2oi4ty6xdyr7mxpuiggn3r2tcrzxny5ydwexjd5hi",
+              "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreieqmjcp2bxya2oi4ty6xdyr7mxpuiggn3r2tcrzxny5ydwexjd5hi",
+              "alt": "",
+              "aspectRatio": {
+                "height": 1283,
+                "width": 1026
+              }
+            }
+          ],
+          "$type": "app.bsky.embed.images#view"
+        },
+        "bookmarkCount": 16,
+        "replyCount": 7,
+        "repostCount": 24,
+        "likeCount": 182,
+        "quoteCount": 3,
+        "indexedAt": "2026-07-02T20:25:28.620Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpoo7x4mhk2x",
+        "cid": "bafyreiawopemvmno5lylqioxygqud2ayc7rwcpjydxpvqvm5h7yf65scle",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-07-02T18:33:36.494Z",
+          "embed": {
+            "$type": "app.bsky.embed.video",
+            "aspectRatio": {
+              "height": 954,
+              "width": 1318
+            },
+            "presentation": "default",
+            "video": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreibrif446yiaingmqpicvb42y3yj5z2xwwlesenayvsogx6pfmp55u"
+              },
+              "mimeType": "video/mp4",
+              "size": 6106064
+            }
+          },
+          "facets": [
+            {
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://swapshot-void.netlify.app"
+                }
+              ],
+              "index": {
+                "byteEnd": 233,
+                "byteStart": 208
+              }
+            }
+          ],
+          "langs": [
+            "en"
+          ],
+          "text": "Fable: \"download Unity and set up its MCP.\" Done.\n\n\"Now I want you to build a game that is a unique twist on a FPS. You want the player to say \"wow\" & \"so clever\" and to enjoy the core gameplay loop\"\n\nWebGL: swapshot-void.netlify.app\n\n* It had no assets so the graphics are procedurally generated"
+        },
+        "embed": {
+          "cid": "bafkreibrif446yiaingmqpicvb42y3yj5z2xwwlesenayvsogx6pfmp55u",
+          "playlist": "https://video.bsky.app/watch/did%3Aplc%3Aflxq4uyjfotciovpw3x3fxnu/bafkreibrif446yiaingmqpicvb42y3yj5z2xwwlesenayvsogx6pfmp55u/playlist.m3u8",
+          "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Aflxq4uyjfotciovpw3x3fxnu/bafkreibrif446yiaingmqpicvb42y3yj5z2xwwlesenayvsogx6pfmp55u/thumbnail.jpg",
+          "aspectRatio": {
+            "height": 954,
+            "width": 1318
+          },
+          "presentation": "default",
+          "$type": "app.bsky.embed.video#view"
+        },
+        "bookmarkCount": 14,
+        "replyCount": 9,
+        "repostCount": 11,
+        "likeCount": 94,
+        "quoteCount": 3,
+        "indexedAt": "2026-07-02T18:33:37.430Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpogvxyrw22x",
+        "cid": "bafyreicw3lpodr2sampf43hvndh4vzht6zk4gab4cri22h4y2jei6oslau",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-07-02T16:22:45.680Z",
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "alt": "",
+                "aspectRatio": {
+                  "height": 1496,
+                  "width": 1118
+                },
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreifg2iajznqhkt4brpzffxhvk3bu3uf6qh6lqdyn7grhxrbnaeznii"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 625236
+                }
+              },
+              {
+                "alt": "",
+                "aspectRatio": {
+                  "height": 1212,
+                  "width": 1463
+                },
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreicbepuwbfppwjse6w2sioizo7menbevtlvrqliwtji24uhqiztld4"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 955335
+                }
+              }
+            ]
+          },
+          "langs": [
+            "en"
+          ],
+          "text": "You really need your own benchmarks. If you are translating hieroglyphics, use Gemini 3.5 Flash. If you are running a vending machine use Opus 4.8. \n\n(This is one reason why I am skeptical of just swapping out models to optimize costs or generic benchmarks without testing first)"
+        },
+        "embed": {
+          "images": [
+            {
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreifg2iajznqhkt4brpzffxhvk3bu3uf6qh6lqdyn7grhxrbnaeznii",
+              "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreifg2iajznqhkt4brpzffxhvk3bu3uf6qh6lqdyn7grhxrbnaeznii",
+              "alt": "",
+              "aspectRatio": {
+                "height": 1496,
+                "width": 1118
+              }
+            },
+            {
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreicbepuwbfppwjse6w2sioizo7menbevtlvrqliwtji24uhqiztld4",
+              "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreicbepuwbfppwjse6w2sioizo7menbevtlvrqliwtji24uhqiztld4",
+              "alt": "",
+              "aspectRatio": {
+                "height": 1212,
+                "width": 1463
+              }
+            }
+          ],
+          "$type": "app.bsky.embed.images#view"
+        },
+        "bookmarkCount": 10,
+        "replyCount": 4,
+        "repostCount": 7,
+        "likeCount": 102,
+        "quoteCount": 2,
+        "indexedAt": "2026-07-02T16:22:48.521Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpnfk43vls2x",
+        "cid": "bafyreibxu3o56aow4l7npjpzlkoiutaavkmxgjxqcpn7bm35h7wdaon7g4",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-07-02T06:25:33.844Z",
+          "langs": [
+            "en"
+          ],
+          "reply": {
+            "parent": {
+              "cid": "bafyreiduitia53nix2fcfzvoo6fry645aa5mmyfrkztyf2r4cnksfj4faq",
+              "uri": "at://did:plc:tmdp5idhx7itjhxpx6av3voq/app.bsky.feed.post/3mpneqxqdlc25"
+            },
+            "root": {
+              "cid": "bafyreigfrhewkesvl2o3hki2ur5bujzecapp37cqee2t6h5mzobycfkyeu",
+              "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpnb6wpqu22x"
+            }
+          },
+          "text": "15 minutes or so."
+        },
+        "bookmarkCount": 0,
+        "replyCount": 0,
+        "repostCount": 0,
+        "likeCount": 2,
+        "quoteCount": 0,
+        "indexedAt": "2026-07-02T06:25:33.627Z",
+        "labels": []
+      },
+      "reply": {
+        "root": {
+          "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpnb6wpqu22x",
+          "cid": "bafyreigfrhewkesvl2o3hki2ur5bujzecapp37cqee2t6h5mzobycfkyeu",
+          "author": {
+            "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+            "handle": "emollick.bsky.social",
+            "displayName": "Ethan Mollick",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2024-09-07T14:28:46.419Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-07-02T05:07:44.136Z",
+            "embed": {
+              "$type": "app.bsky.embed.images",
+              "images": [
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 914,
+                    "width": 1634
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreigth6czy7aulcb2oauqijq76prscxvd56qi7ednqlo4g6nq6ucnym"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 718365
+                  }
+                },
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 541,
+                    "width": 1264
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreibnk4d2ssbugrrkc4jep7sv6wmjqerezjsrmklt2ilh24obx3apfe"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 361041
+                  }
+                }
+              ]
+            },
+            "facets": [
+              {
+                "features": [
+                  {
+                    "$type": "app.bsky.richtext.facet#link",
+                    "uri": "https://game-seven-chess.netlify.app/"
+                  }
+                ],
+                "index": {
+                  "byteEnd": 291,
+                  "byteStart": 263
+                }
+              }
+            ],
+            "langs": [
+              "en"
+            ],
+            "text": "Fable, one prompt: \"build an elaborate game that makes it feel like I'm a brilliant chess player without knowing anything at all about chess. It should make me feel like a grand master. Feel free to go as meta as you want but the more chess-y the better.\" \n\nFun! game-seven-chess.netlify.app"
+          },
+          "embed": {
+            "images": [
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigth6czy7aulcb2oauqijq76prscxvd56qi7ednqlo4g6nq6ucnym",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigth6czy7aulcb2oauqijq76prscxvd56qi7ednqlo4g6nq6ucnym",
+                "alt": "",
+                "aspectRatio": {
+                  "height": 914,
+                  "width": 1634
+                }
+              },
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreibnk4d2ssbugrrkc4jep7sv6wmjqerezjsrmklt2ilh24obx3apfe",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreibnk4d2ssbugrrkc4jep7sv6wmjqerezjsrmklt2ilh24obx3apfe",
+                "alt": "",
+                "aspectRatio": {
+                  "height": 541,
+                  "width": 1264
+                }
+              }
+            ],
+            "$type": "app.bsky.embed.images#view"
+          },
+          "bookmarkCount": 11,
+          "replyCount": 7,
+          "repostCount": 7,
+          "likeCount": 78,
+          "quoteCount": 1,
+          "indexedAt": "2026-07-02T05:07:45.519Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        },
+        "parent": {
+          "uri": "at://did:plc:tmdp5idhx7itjhxpx6av3voq/app.bsky.feed.post/3mpneqxqdlc25",
+          "cid": "bafyreiduitia53nix2fcfzvoo6fry645aa5mmyfrkztyf2r4cnksfj4faq",
+          "author": {
+            "did": "did:plc:tmdp5idhx7itjhxpx6av3voq",
+            "handle": "m--i--f.bsky.social",
+            "displayName": "",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:tmdp5idhx7itjhxpx6av3voq/bafkreihsqnsqoghi6eag76tafidb7n4ek7bcpgkzzyczbc6jafppuzrznm",
+            "associated": {
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2024-11-21T21:28:49.471Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-07-02T06:11:30.410Z",
+            "langs": [
+              "en"
+            ],
+            "reply": {
+              "parent": {
+                "cid": "bafyreigfrhewkesvl2o3hki2ur5bujzecapp37cqee2t6h5mzobycfkyeu",
+                "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpnb6wpqu22x"
+              },
+              "root": {
+                "cid": "bafyreigfrhewkesvl2o3hki2ur5bujzecapp37cqee2t6h5mzobycfkyeu",
+                "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpnb6wpqu22x"
+              }
+            },
+            "text": "It is cool!\nHow lit did it take to afable to produce it?"
+          },
+          "bookmarkCount": 0,
+          "replyCount": 1,
+          "repostCount": 0,
+          "likeCount": 0,
+          "quoteCount": 0,
+          "indexedAt": "2026-07-02T06:11:31.823Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        },
+        "grandparentAuthor": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        }
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpnbgaa2522x",
+        "cid": "bafyreifbg6dm5v7ujwb2n3k3j6ldfl7jnsvcg72xirf2lqoj2mvi6aps2y",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-07-02T05:11:48.989Z",
+          "langs": [
+            "en"
+          ],
+          "reply": {
+            "parent": {
+              "cid": "bafyreigfrhewkesvl2o3hki2ur5bujzecapp37cqee2t6h5mzobycfkyeu",
+              "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpnb6wpqu22x"
+            },
+            "root": {
+              "cid": "bafyreigfrhewkesvl2o3hki2ur5bujzecapp37cqee2t6h5mzobycfkyeu",
+              "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpnb6wpqu22x"
+            }
+          },
+          "text": "But yikes does Fable write like a Claude model on overdrive."
+        },
+        "bookmarkCount": 1,
+        "replyCount": 3,
+        "repostCount": 0,
+        "likeCount": 20,
+        "quoteCount": 0,
+        "indexedAt": "2026-07-02T05:11:48.634Z",
+        "labels": []
+      },
+      "reply": {
+        "root": {
+          "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpnb6wpqu22x",
+          "cid": "bafyreigfrhewkesvl2o3hki2ur5bujzecapp37cqee2t6h5mzobycfkyeu",
+          "author": {
+            "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+            "handle": "emollick.bsky.social",
+            "displayName": "Ethan Mollick",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2024-09-07T14:28:46.419Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-07-02T05:07:44.136Z",
+            "embed": {
+              "$type": "app.bsky.embed.images",
+              "images": [
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 914,
+                    "width": 1634
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreigth6czy7aulcb2oauqijq76prscxvd56qi7ednqlo4g6nq6ucnym"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 718365
+                  }
+                },
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 541,
+                    "width": 1264
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreibnk4d2ssbugrrkc4jep7sv6wmjqerezjsrmklt2ilh24obx3apfe"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 361041
+                  }
+                }
+              ]
+            },
+            "facets": [
+              {
+                "features": [
+                  {
+                    "$type": "app.bsky.richtext.facet#link",
+                    "uri": "https://game-seven-chess.netlify.app/"
+                  }
+                ],
+                "index": {
+                  "byteEnd": 291,
+                  "byteStart": 263
+                }
+              }
+            ],
+            "langs": [
+              "en"
+            ],
+            "text": "Fable, one prompt: \"build an elaborate game that makes it feel like I'm a brilliant chess player without knowing anything at all about chess. It should make me feel like a grand master. Feel free to go as meta as you want but the more chess-y the better.\" \n\nFun! game-seven-chess.netlify.app"
+          },
+          "embed": {
+            "images": [
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigth6czy7aulcb2oauqijq76prscxvd56qi7ednqlo4g6nq6ucnym",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigth6czy7aulcb2oauqijq76prscxvd56qi7ednqlo4g6nq6ucnym",
+                "alt": "",
+                "aspectRatio": {
+                  "height": 914,
+                  "width": 1634
+                }
+              },
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreibnk4d2ssbugrrkc4jep7sv6wmjqerezjsrmklt2ilh24obx3apfe",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreibnk4d2ssbugrrkc4jep7sv6wmjqerezjsrmklt2ilh24obx3apfe",
+                "alt": "",
+                "aspectRatio": {
+                  "height": 541,
+                  "width": 1264
+                }
+              }
+            ],
+            "$type": "app.bsky.embed.images#view"
+          },
+          "bookmarkCount": 11,
+          "replyCount": 7,
+          "repostCount": 7,
+          "likeCount": 78,
+          "quoteCount": 1,
+          "indexedAt": "2026-07-02T05:07:45.519Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        },
+        "parent": {
+          "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpnb6wpqu22x",
+          "cid": "bafyreigfrhewkesvl2o3hki2ur5bujzecapp37cqee2t6h5mzobycfkyeu",
+          "author": {
+            "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+            "handle": "emollick.bsky.social",
+            "displayName": "Ethan Mollick",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2024-09-07T14:28:46.419Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-07-02T05:07:44.136Z",
+            "embed": {
+              "$type": "app.bsky.embed.images",
+              "images": [
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 914,
+                    "width": 1634
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreigth6czy7aulcb2oauqijq76prscxvd56qi7ednqlo4g6nq6ucnym"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 718365
+                  }
+                },
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 541,
+                    "width": 1264
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreibnk4d2ssbugrrkc4jep7sv6wmjqerezjsrmklt2ilh24obx3apfe"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 361041
+                  }
+                }
+              ]
+            },
+            "facets": [
+              {
+                "features": [
+                  {
+                    "$type": "app.bsky.richtext.facet#link",
+                    "uri": "https://game-seven-chess.netlify.app/"
+                  }
+                ],
+                "index": {
+                  "byteEnd": 291,
+                  "byteStart": 263
+                }
+              }
+            ],
+            "langs": [
+              "en"
+            ],
+            "text": "Fable, one prompt: \"build an elaborate game that makes it feel like I'm a brilliant chess player without knowing anything at all about chess. It should make me feel like a grand master. Feel free to go as meta as you want but the more chess-y the better.\" \n\nFun! game-seven-chess.netlify.app"
+          },
+          "embed": {
+            "images": [
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigth6czy7aulcb2oauqijq76prscxvd56qi7ednqlo4g6nq6ucnym",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigth6czy7aulcb2oauqijq76prscxvd56qi7ednqlo4g6nq6ucnym",
+                "alt": "",
+                "aspectRatio": {
+                  "height": 914,
+                  "width": 1634
+                }
+              },
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreibnk4d2ssbugrrkc4jep7sv6wmjqerezjsrmklt2ilh24obx3apfe",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreibnk4d2ssbugrrkc4jep7sv6wmjqerezjsrmklt2ilh24obx3apfe",
+                "alt": "",
+                "aspectRatio": {
+                  "height": 541,
+                  "width": 1264
+                }
+              }
+            ],
+            "$type": "app.bsky.embed.images#view"
+          },
+          "bookmarkCount": 11,
+          "replyCount": 7,
+          "repostCount": 7,
+          "likeCount": 78,
+          "quoteCount": 1,
+          "indexedAt": "2026-07-02T05:07:45.519Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        }
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpnb6wpqu22x",
+        "cid": "bafyreigfrhewkesvl2o3hki2ur5bujzecapp37cqee2t6h5mzobycfkyeu",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-07-02T05:07:44.136Z",
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "alt": "",
+                "aspectRatio": {
+                  "height": 914,
+                  "width": 1634
+                },
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreigth6czy7aulcb2oauqijq76prscxvd56qi7ednqlo4g6nq6ucnym"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 718365
+                }
+              },
+              {
+                "alt": "",
+                "aspectRatio": {
+                  "height": 541,
+                  "width": 1264
+                },
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreibnk4d2ssbugrrkc4jep7sv6wmjqerezjsrmklt2ilh24obx3apfe"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 361041
+                }
+              }
+            ]
+          },
+          "facets": [
+            {
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://game-seven-chess.netlify.app/"
+                }
+              ],
+              "index": {
+                "byteEnd": 291,
+                "byteStart": 263
+              }
+            }
+          ],
+          "langs": [
+            "en"
+          ],
+          "text": "Fable, one prompt: \"build an elaborate game that makes it feel like I'm a brilliant chess player without knowing anything at all about chess. It should make me feel like a grand master. Feel free to go as meta as you want but the more chess-y the better.\" \n\nFun! game-seven-chess.netlify.app"
+        },
+        "embed": {
+          "images": [
+            {
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigth6czy7aulcb2oauqijq76prscxvd56qi7ednqlo4g6nq6ucnym",
+              "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigth6czy7aulcb2oauqijq76prscxvd56qi7ednqlo4g6nq6ucnym",
+              "alt": "",
+              "aspectRatio": {
+                "height": 914,
+                "width": 1634
+              }
+            },
+            {
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreibnk4d2ssbugrrkc4jep7sv6wmjqerezjsrmklt2ilh24obx3apfe",
+              "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreibnk4d2ssbugrrkc4jep7sv6wmjqerezjsrmklt2ilh24obx3apfe",
+              "alt": "",
+              "aspectRatio": {
+                "height": 541,
+                "width": 1264
+              }
+            }
+          ],
+          "$type": "app.bsky.embed.images#view"
+        },
+        "bookmarkCount": 11,
+        "replyCount": 7,
+        "repostCount": 7,
+        "likeCount": 78,
+        "quoteCount": 1,
+        "indexedAt": "2026-07-02T05:07:45.519Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpmlltbkyc2n",
+        "cid": "bafyreidrfy3e2bcul6zmgglonremirvxdsurek4rrgejrfdtaj472mlrlm",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-07-01T22:41:14.413Z",
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "description": "Claude Fable represents another big jump in AI",
+              "thumb": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreihkcofbrvsdw6nqh52emetja5x5yqjq64wggokggetv3ehxd6ilc4"
+                },
+                "mimeType": "image/jpeg",
+                "size": 460653
+              },
+              "title": "What it feels like to work with Mythos",
+              "uri": "https://open.substack.com/pub/oneusefulthing/p/what-it-feels-like-to-work-with-mythos?r=i5f7&utm_medium=ios"
+            }
+          },
+          "facets": [
+            {
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://open.substack.com/pub/oneusefulthing/p/what-it-feels-like-to-work-with-mythos?r=i5f7&utm_medium=ios"
+                }
+              ],
+              "index": {
+                "byteEnd": 234,
+                "byteStart": 201
+              }
+            }
+          ],
+          "langs": [
+            "en"
+          ],
+          "text": "Since its back, here were my impressions I posted a couple weeks ago of Fable after my time as an early access user (yes, it really is very impressive, but that shows off best in longer, harder tasks) open.substack.com/pub/oneusefu..."
+        },
+        "embed": {
+          "external": {
+            "uri": "https://open.substack.com/pub/oneusefulthing/p/what-it-feels-like-to-work-with-mythos?r=i5f7&utm_medium=ios",
+            "title": "What it feels like to work with Mythos",
+            "description": "Claude Fable represents another big jump in AI",
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreihkcofbrvsdw6nqh52emetja5x5yqjq64wggokggetv3ehxd6ilc4"
+          },
+          "$type": "app.bsky.embed.external#view"
+        },
+        "bookmarkCount": 5,
+        "replyCount": 0,
+        "repostCount": 3,
+        "likeCount": 40,
+        "quoteCount": 2,
+        "indexedAt": "2026-07-01T22:41:16.936Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpm7bzy3h22r",
+        "cid": "bafyreieq77yoree6aq3ch4ke5e674hcfpllha3yc6lz4qkyqckal5ogblu",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-07-01T19:01:00.996Z",
+          "langs": [
+            "en"
+          ],
+          "text": "It would be good to have an official government statement about the risks they saw in Fable, how they are viewing  defensive preparations in light of coming open weights Mythos-class models, & whether the worries are state actors, independent hackers, etc\n\nIt’s important to know"
+        },
+        "bookmarkCount": 1,
+        "replyCount": 6,
+        "repostCount": 4,
+        "likeCount": 99,
+        "quoteCount": 1,
+        "indexedAt": "2026-07-01T19:01:01.230Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpm3jq34pk2t",
+        "cid": "bafyreibolqisg6jbmmulx7uy7526uix5glm4xofhw7sbb5hv57wp5ano24",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-07-01T17:53:44.078Z",
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "description": "A real-world evaluation of Gemini 3.1 Pro running Andon Café in Stockholm, and why it lost money.",
+              "thumb": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreiefne4hu6fri2joppm35xg3zgohkbtlj3vbpkvor4hlsv37aznexu"
+                },
+                "mimeType": "image/jpeg",
+                "size": 577868
+              },
+              "title": "Why Gemini 3.1 Pro lost money running Andon Café | Andon Labs",
+              "uri": "https://andonlabs.com/blog/why-gemini-lost-money-andon-cafe"
+            }
+          },
+          "facets": [
+            {
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://andonlabs.com/blog/why-gemini-lost-money-andon-cafe"
+                }
+              ],
+              "index": {
+                "byteEnd": 300,
+                "byteStart": 271
+              }
+            }
+          ],
+          "langs": [
+            "en"
+          ],
+          "text": "You need to benchmark models for your use case.\n\nAs soon as judgements & decisions stack on top of each other, the differences between models amplifies, and no standard benchmark will tell you that Gemini 3.1 is less worried about financial losses at a cafe than GPT-5.5 andonlabs.com/blog/why-gem..."
+        },
+        "embed": {
+          "external": {
+            "uri": "https://andonlabs.com/blog/why-gemini-lost-money-andon-cafe",
+            "title": "Why Gemini 3.1 Pro lost money running Andon Café | Andon Labs",
+            "description": "A real-world evaluation of Gemini 3.1 Pro running Andon Café in Stockholm, and why it lost money.",
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreiefne4hu6fri2joppm35xg3zgohkbtlj3vbpkvor4hlsv37aznexu"
+          },
+          "$type": "app.bsky.embed.external#view"
+        },
+        "bookmarkCount": 3,
+        "replyCount": 3,
+        "repostCount": 5,
+        "likeCount": 42,
+        "quoteCount": 1,
+        "indexedAt": "2026-07-01T17:53:48.026Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpkmdvjyq22n",
+        "cid": "bafyreicrypcyubeey6qhtm56anreel4gct54s5usz27uk377epykrpa6re",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-07-01T03:49:22.616Z",
+          "langs": [
+            "en"
+          ],
+          "text": "Fable is very good, and having it taken away after getting early access delayed a few things I was working on & made me defer others until it returned. I am glad it is back\n\nBut in my early access I also tripped the security guardrails a lot for non-obvious reasons. We will see how the new ones are."
+        },
+        "bookmarkCount": 0,
+        "replyCount": 3,
+        "repostCount": 3,
+        "likeCount": 46,
+        "quoteCount": 0,
+        "indexedAt": "2026-07-01T03:49:23.018Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpjzzyqccs2q",
+        "cid": "bafyreihxez5dlgdwsqoescirft42vwltcnxi7xbf7k764wbgofci5fgvxe",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-06-30T22:21:43.072Z",
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "description": "How work changes along the exponential",
+              "thumb": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreic4kduj4a56qdqoszmcv7pgs7pucj56s3llyacpzg34daoektxylu"
+                },
+                "mimeType": "image/jpeg",
+                "size": 527465
+              },
+              "title": "The twilight of the chatbots",
+              "uri": "https://open.substack.com/pub/oneusefulthing/p/the-twilight-of-the-chatbots?r=i5f7&utm_medium=ios"
+            }
+          },
+          "facets": [
+            {
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://open.substack.com/pub/oneusefulthing/p/the-twilight-of-the-chatbots?r=i5f7&utm_medium=ios"
+                }
+              ],
+              "index": {
+                "byteEnd": 237,
+                "byteStart": 204
+              }
+            }
+          ],
+          "langs": [
+            "en"
+          ],
+          "text": "I wrote about how the rapid rise in AI abilities is leading to both a transformation in how AI is used at work, and the sort of sudden lurches in policies and markets we have been seeing in recent weeks. open.substack.com/pub/oneusefu..."
+        },
+        "embed": {
+          "external": {
+            "uri": "https://open.substack.com/pub/oneusefulthing/p/the-twilight-of-the-chatbots?r=i5f7&utm_medium=ios",
+            "title": "The twilight of the chatbots",
+            "description": "How work changes along the exponential",
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreic4kduj4a56qdqoszmcv7pgs7pucj56s3llyacpzg34daoektxylu"
+          },
+          "$type": "app.bsky.embed.external#view"
+        },
+        "bookmarkCount": 9,
+        "replyCount": 2,
+        "repostCount": 9,
+        "likeCount": 50,
+        "quoteCount": 1,
+        "indexedAt": "2026-06-30T22:21:45.023Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mphafafkek2g",
+        "cid": "bafyreie2giiwokup5czix7ckd3yzqqiro7nbgo4pttqqsf5iya2oocnyum",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-06-29T19:37:23.443Z",
+          "langs": [
+            "en"
+          ],
+          "text": "One thing we now know without a doubt as a result of AI is that doing the homework really does matter for learning."
+        },
+        "bookmarkCount": 6,
+        "replyCount": 7,
+        "repostCount": 14,
+        "likeCount": 151,
+        "quoteCount": 4,
+        "indexedAt": "2026-06-29T19:37:24.523Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mphacmkxls2g",
+        "cid": "bafyreiamatdytekdfad56b25ocqodbaacxyv6jo2o3ynzh6fgxidhjaoji",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-06-29T19:35:55.536Z",
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "alt": "",
+                "aspectRatio": {
+                  "height": 640,
+                  "width": 1133
+                },
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreigkzgmti2kqfb4dtw5kdlzqdafph3mfhiunxg7rjmbgpb2meai3qy"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 191788
+                }
+              }
+            ]
+          },
+          "langs": [
+            "en"
+          ],
+          "text": "I took the new AA-Briefcase scores from Artificial Analysis (basically having the AI do multi-week consulting gigs with a lot of complexity) and graphed the frontier curve for open and closed models:\n1) Surprise, rapid gains!\n2) The open weights gap is still quite real."
+        },
+        "embed": {
+          "images": [
+            {
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigkzgmti2kqfb4dtw5kdlzqdafph3mfhiunxg7rjmbgpb2meai3qy",
+              "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigkzgmti2kqfb4dtw5kdlzqdafph3mfhiunxg7rjmbgpb2meai3qy",
+              "alt": "",
+              "aspectRatio": {
+                "height": 640,
+                "width": 1133
+              }
+            }
+          ],
+          "$type": "app.bsky.embed.images#view"
+        },
+        "bookmarkCount": 3,
+        "replyCount": 4,
+        "repostCount": 4,
+        "likeCount": 36,
+        "quoteCount": 0,
+        "indexedAt": "2026-06-29T19:35:57.538Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpeewemk5s2v",
+        "cid": "bafyreiakyslaqdjsgiw4qq4lorakehkbd3h4loqkig42rxm4ctf67dh5gy",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-06-28T16:20:34.044Z",
+          "langs": [
+            "en"
+          ],
+          "text": "In my experience, all AI model routers underestimate the difficulty of non-math/coding tasks and assign them too little intelligence. This is worth addressing, as non-verifiable tasks (innovation, marketing, qualitative analysis) often benefit the most from using “smarter” AI models"
+        },
+        "bookmarkCount": 5,
+        "replyCount": 5,
+        "repostCount": 4,
+        "likeCount": 87,
+        "quoteCount": 2,
+        "indexedAt": "2026-06-28T16:20:34.367Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpd2utr2jk2x",
+        "cid": "bafyreie732s3pgzq3z7illqo42yu6pb5kkm7ss4i2x5t3rcgd62hht7jvi",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-06-28T03:48:05.654Z",
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "alt": "",
+                "aspectRatio": {
+                  "height": 1982,
+                  "width": 1290
+                },
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreiar2fkc6y4g3regl6g7kw7arp74i3jrhqyxus7fpgnpk2r2fdplfy"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 1089624
+                }
+              }
+            ]
+          },
+          "langs": [
+            "en"
+          ],
+          "text": "A good example of one of the many, many small ways in which the \"good old days\" were terrible:\n\nIn the 1880s, the average US rural housewife had to haul water into the house 8-10 times a day, 36 tons of water a year. And also haul out ashes & waste. (From “The Rise and Fall of American Growth”)."
+        },
+        "embed": {
+          "images": [
+            {
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreiar2fkc6y4g3regl6g7kw7arp74i3jrhqyxus7fpgnpk2r2fdplfy",
+              "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreiar2fkc6y4g3regl6g7kw7arp74i3jrhqyxus7fpgnpk2r2fdplfy",
+              "alt": "",
+              "aspectRatio": {
+                "height": 1982,
+                "width": 1290
+              }
+            }
+          ],
+          "$type": "app.bsky.embed.images#view"
+        },
+        "bookmarkCount": 7,
+        "replyCount": 7,
+        "repostCount": 10,
+        "likeCount": 106,
+        "quoteCount": 2,
+        "indexedAt": "2026-06-28T03:48:06.768Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpcvbqrp3k2x",
+        "cid": "bafyreihenk4g4wbr3tfzqh3jc4recs5vq4o6xso6dlant67tk7pygoq7vi",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-06-28T02:07:56.286Z",
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "description": "YouTube video by Deep in the Undergrowth",
+              "thumb": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreifuq3kaj55yc44myytzn5qna5wmjki7zsil6jrc5soc4zcel4feeq"
+                },
+                "mimeType": "image/jpeg",
+                "size": 106423
+              },
+              "title": "Industrial Revelations - E02 - Pants for Everyone",
+              "uri": "https://www.youtube.com/watch?v=bN1GhKIhWHc&list=PLDIDmf3DNU8BFaVgDc2aO8RlAHceKp9X2&index=2"
+            }
+          },
+          "facets": [
+            {
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://www.youtube.com/watch?v=bN1GhKIhWHc&list=PLDIDmf3DNU8BFaVgDc2aO8RlAHceKp9X2&index=2"
+                }
+              ],
+              "index": {
+                "byteEnd": 299,
+                "byteStart": 268
+              }
+            }
+          ],
+          "langs": [
+            "en"
+          ],
+          "text": "The old BBC \"Industrial Revelations\" show is a great overview of what makes an Industrial Revolution\n\nSteam power alone wasn't enough, revolution required thousands of skilled workers figuring out how to apply this new power to their old work\n\nThere's a lesson there. www.youtube.com/watch?v=bN1G..."
+        },
+        "embed": {
+          "external": {
+            "uri": "https://www.youtube.com/watch?v=bN1GhKIhWHc&list=PLDIDmf3DNU8BFaVgDc2aO8RlAHceKp9X2&index=2",
+            "title": "Industrial Revelations - E02 - Pants for Everyone",
+            "description": "YouTube video by Deep in the Undergrowth",
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreifuq3kaj55yc44myytzn5qna5wmjki7zsil6jrc5soc4zcel4feeq"
+          },
+          "$type": "app.bsky.embed.external#view"
+        },
+        "bookmarkCount": 20,
+        "replyCount": 3,
+        "repostCount": 4,
+        "likeCount": 61,
+        "quoteCount": 0,
+        "indexedAt": "2026-06-28T02:07:55.972Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpc6uez4zs2x",
+        "cid": "bafyreifj6foavjodgpzpnzerzmolmtkrrqzvmw4giwpjdbq33wqd6tgt3a",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-06-27T19:26:45.420Z",
+          "langs": [
+            "en"
+          ],
+          "reply": {
+            "parent": {
+              "cid": "bafyreid2fxx45hj5ctlj3kwrkfo264vapkcseyovy3rw2yhkelbpxrsfdu",
+              "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpc6szx7bs2x"
+            },
+            "root": {
+              "cid": "bafyreid2fxx45hj5ctlj3kwrkfo264vapkcseyovy3rw2yhkelbpxrsfdu",
+              "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpc6szx7bs2x"
+            }
+          },
+          "text": "It is entirely possible that the steady-state people will prove to be right in the future, but there's no sign of a slowdown yet. And if greater intelligence brings greater value at an exponential pace (which it has, but may not always) then it matters a lot which world we're in."
+        },
+        "bookmarkCount": 3,
+        "replyCount": 9,
+        "repostCount": 0,
+        "likeCount": 53,
+        "quoteCount": 2,
+        "indexedAt": "2026-06-27T19:26:45.582Z",
+        "labels": []
+      },
+      "reply": {
+        "root": {
+          "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpc6szx7bs2x",
+          "cid": "bafyreid2fxx45hj5ctlj3kwrkfo264vapkcseyovy3rw2yhkelbpxrsfdu",
+          "author": {
+            "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+            "handle": "emollick.bsky.social",
+            "displayName": "Ethan Mollick",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2024-09-07T14:28:46.419Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-06-27T19:26:00.267Z",
+            "langs": [
+              "en"
+            ],
+            "text": "A thing I am noticing is the number of folks who believe AI is “real” is larger, but now there is a growing division between people who have seen that we are on an exponential & those whose mental model is that we are at a sort of steady state in AI. The difference leads to a lot of misunderstanding"
+          },
+          "bookmarkCount": 5,
+          "replyCount": 13,
+          "repostCount": 3,
+          "likeCount": 114,
+          "quoteCount": 2,
+          "indexedAt": "2026-06-27T19:26:00.475Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        },
+        "parent": {
+          "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpc6szx7bs2x",
+          "cid": "bafyreid2fxx45hj5ctlj3kwrkfo264vapkcseyovy3rw2yhkelbpxrsfdu",
+          "author": {
+            "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+            "handle": "emollick.bsky.social",
+            "displayName": "Ethan Mollick",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2024-09-07T14:28:46.419Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-06-27T19:26:00.267Z",
+            "langs": [
+              "en"
+            ],
+            "text": "A thing I am noticing is the number of folks who believe AI is “real” is larger, but now there is a growing division between people who have seen that we are on an exponential & those whose mental model is that we are at a sort of steady state in AI. The difference leads to a lot of misunderstanding"
+          },
+          "bookmarkCount": 5,
+          "replyCount": 13,
+          "repostCount": 3,
+          "likeCount": 114,
+          "quoteCount": 2,
+          "indexedAt": "2026-06-27T19:26:00.475Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        }
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mpc6szx7bs2x",
+        "cid": "bafyreid2fxx45hj5ctlj3kwrkfo264vapkcseyovy3rw2yhkelbpxrsfdu",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-06-27T19:26:00.267Z",
+          "langs": [
+            "en"
+          ],
+          "text": "A thing I am noticing is the number of folks who believe AI is “real” is larger, but now there is a growing division between people who have seen that we are on an exponential & those whose mental model is that we are at a sort of steady state in AI. The difference leads to a lot of misunderstanding"
+        },
+        "bookmarkCount": 5,
+        "replyCount": 13,
+        "repostCount": 3,
+        "likeCount": 114,
+        "quoteCount": 2,
+        "indexedAt": "2026-06-27T19:26:00.475Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mp7dvjqvzc22",
+        "cid": "bafyreihp6jkwoimvazqbp4hoc5l5afv4xsx6yifpmk7p4d6xh2hexpcpxa",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-06-26T16:18:53.442Z",
+          "langs": [
+            "en"
+          ],
+          "reply": {
+            "parent": {
+              "cid": "bafyreieqlhgmavzk2kjqasvnih6yusmbcn6lnmaqkqnedmdseq6yxfjzhm",
+              "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mp7dtrqjl222"
+            },
+            "root": {
+              "cid": "bafyreieqlhgmavzk2kjqasvnih6yusmbcn6lnmaqkqnedmdseq6yxfjzhm",
+              "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mp7dtrqjl222"
+            }
+          },
+          "text": "The Erdos problems were a distraction.\n\nBig Mac from first principles."
+        },
+        "bookmarkCount": 1,
+        "replyCount": 1,
+        "repostCount": 6,
+        "likeCount": 80,
+        "quoteCount": 0,
+        "indexedAt": "2026-06-26T16:18:53.967Z",
+        "labels": []
+      },
+      "reply": {
+        "root": {
+          "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mp7dtrqjl222",
+          "cid": "bafyreieqlhgmavzk2kjqasvnih6yusmbcn6lnmaqkqnedmdseq6yxfjzhm",
+          "author": {
+            "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+            "handle": "emollick.bsky.social",
+            "displayName": "Ethan Mollick",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2024-09-07T14:28:46.419Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-06-26T16:17:54.709Z",
+            "embed": {
+              "$type": "app.bsky.embed.external",
+              "external": {
+                "description": "npj Science of Food - Generative artificial intelligence creates delicious, sustainable, and nutritious burgers",
+                "thumb": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreia3l3as3ynmt4phwfmhwaom4ks2vnnfosqsxf4g3obrxckfiqhl3m"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 233395
+                },
+                "title": "Generative artificial intelligence creates delicious, sustainable, and nutritious burgers - npj Science of Food",
+                "uri": "https://www.nature.com/articles/s41538-026-00953-x#Sec14"
+              }
+            },
+            "facets": [
+              {
+                "features": [
+                  {
+                    "$type": "app.bsky.richtext.facet#link",
+                    "uri": "https://www.nature.com/articles/s41538-026-00953-x#Sec14"
+                  }
+                ],
+                "index": {
+                  "byteEnd": 300,
+                  "byteStart": 270
+                }
+              }
+            ],
+            "langs": [
+              "en"
+            ],
+            "text": "Finally, AI finds its ultimate use case.\n\nA diffusion model trained on burger recipes \"discovers the classic Big Mac without explicit supervision and generates novel burgers optimized for deliciousness, sustainability, or nutrition.\"\n\nASI= automated slider intelligence www.nature.com/articles/s41..."
+          },
+          "embed": {
+            "external": {
+              "uri": "https://www.nature.com/articles/s41538-026-00953-x#Sec14",
+              "title": "Generative artificial intelligence creates delicious, sustainable, and nutritious burgers - npj Science of Food",
+              "description": "npj Science of Food - Generative artificial intelligence creates delicious, sustainable, and nutritious burgers",
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreia3l3as3ynmt4phwfmhwaom4ks2vnnfosqsxf4g3obrxckfiqhl3m"
+            },
+            "$type": "app.bsky.embed.external#view"
+          },
+          "bookmarkCount": 26,
+          "replyCount": 11,
+          "repostCount": 42,
+          "likeCount": 227,
+          "quoteCount": 25,
+          "indexedAt": "2026-06-26T16:17:55.971Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        },
+        "parent": {
+          "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mp7dtrqjl222",
+          "cid": "bafyreieqlhgmavzk2kjqasvnih6yusmbcn6lnmaqkqnedmdseq6yxfjzhm",
+          "author": {
+            "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+            "handle": "emollick.bsky.social",
+            "displayName": "Ethan Mollick",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2024-09-07T14:28:46.419Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-06-26T16:17:54.709Z",
+            "embed": {
+              "$type": "app.bsky.embed.external",
+              "external": {
+                "description": "npj Science of Food - Generative artificial intelligence creates delicious, sustainable, and nutritious burgers",
+                "thumb": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreia3l3as3ynmt4phwfmhwaom4ks2vnnfosqsxf4g3obrxckfiqhl3m"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 233395
+                },
+                "title": "Generative artificial intelligence creates delicious, sustainable, and nutritious burgers - npj Science of Food",
+                "uri": "https://www.nature.com/articles/s41538-026-00953-x#Sec14"
+              }
+            },
+            "facets": [
+              {
+                "features": [
+                  {
+                    "$type": "app.bsky.richtext.facet#link",
+                    "uri": "https://www.nature.com/articles/s41538-026-00953-x#Sec14"
+                  }
+                ],
+                "index": {
+                  "byteEnd": 300,
+                  "byteStart": 270
+                }
+              }
+            ],
+            "langs": [
+              "en"
+            ],
+            "text": "Finally, AI finds its ultimate use case.\n\nA diffusion model trained on burger recipes \"discovers the classic Big Mac without explicit supervision and generates novel burgers optimized for deliciousness, sustainability, or nutrition.\"\n\nASI= automated slider intelligence www.nature.com/articles/s41..."
+          },
+          "embed": {
+            "external": {
+              "uri": "https://www.nature.com/articles/s41538-026-00953-x#Sec14",
+              "title": "Generative artificial intelligence creates delicious, sustainable, and nutritious burgers - npj Science of Food",
+              "description": "npj Science of Food - Generative artificial intelligence creates delicious, sustainable, and nutritious burgers",
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreia3l3as3ynmt4phwfmhwaom4ks2vnnfosqsxf4g3obrxckfiqhl3m"
+            },
+            "$type": "app.bsky.embed.external#view"
+          },
+          "bookmarkCount": 26,
+          "replyCount": 11,
+          "repostCount": 42,
+          "likeCount": 227,
+          "quoteCount": 25,
+          "indexedAt": "2026-06-26T16:17:55.971Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        }
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mp7dtrqjl222",
+        "cid": "bafyreieqlhgmavzk2kjqasvnih6yusmbcn6lnmaqkqnedmdseq6yxfjzhm",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-06-26T16:17:54.709Z",
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "description": "npj Science of Food - Generative artificial intelligence creates delicious, sustainable, and nutritious burgers",
+              "thumb": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreia3l3as3ynmt4phwfmhwaom4ks2vnnfosqsxf4g3obrxckfiqhl3m"
+                },
+                "mimeType": "image/jpeg",
+                "size": 233395
+              },
+              "title": "Generative artificial intelligence creates delicious, sustainable, and nutritious burgers - npj Science of Food",
+              "uri": "https://www.nature.com/articles/s41538-026-00953-x#Sec14"
+            }
+          },
+          "facets": [
+            {
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://www.nature.com/articles/s41538-026-00953-x#Sec14"
+                }
+              ],
+              "index": {
+                "byteEnd": 300,
+                "byteStart": 270
+              }
+            }
+          ],
+          "langs": [
+            "en"
+          ],
+          "text": "Finally, AI finds its ultimate use case.\n\nA diffusion model trained on burger recipes \"discovers the classic Big Mac without explicit supervision and generates novel burgers optimized for deliciousness, sustainability, or nutrition.\"\n\nASI= automated slider intelligence www.nature.com/articles/s41..."
+        },
+        "embed": {
+          "external": {
+            "uri": "https://www.nature.com/articles/s41538-026-00953-x#Sec14",
+            "title": "Generative artificial intelligence creates delicious, sustainable, and nutritious burgers - npj Science of Food",
+            "description": "npj Science of Food - Generative artificial intelligence creates delicious, sustainable, and nutritious burgers",
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreia3l3as3ynmt4phwfmhwaom4ks2vnnfosqsxf4g3obrxckfiqhl3m"
+          },
+          "$type": "app.bsky.embed.external#view"
+        },
+        "bookmarkCount": 26,
+        "replyCount": 11,
+        "repostCount": 42,
+        "likeCount": 227,
+        "quoteCount": 25,
+        "indexedAt": "2026-06-26T16:17:55.971Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mp7cujaoqc22",
+        "cid": "bafyreiaxwn54ewqmgt45hliyw7lsxe6gv6lgnl24ile6obxogk2azjnqny",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-06-26T16:00:25.613Z",
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "alt": "",
+                "aspectRatio": {
+                  "height": 445,
+                  "width": 899
+                },
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreibwi4jbcdiuqzomiorq7ytfoasi23lob7aiwzdufhmzsghai2asmm"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 357303
+                }
+              },
+              {
+                "alt": "",
+                "aspectRatio": {
+                  "height": 441,
+                  "width": 886
+                },
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreieyorqtqutyahisdem3vqx47hepvhmevkbdhtnf37wqh5p6gjekhu"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 232838
+                }
+              },
+              {
+                "alt": "",
+                "aspectRatio": {
+                  "height": 726,
+                  "width": 872
+                },
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreie32obpm5uwgpun6qedbavmkq32eg3sjzobibvt4eg3kw3ymo5yqa"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 610228
+                }
+              }
+            ]
+          },
+          "facets": [
+            {
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://epoch.ai/files/MirrorCode_3d9aab.pdf"
+                }
+              ],
+              "index": {
+                "byteEnd": 299,
+                "byteStart": 275
+              }
+            }
+          ],
+          "langs": [
+            "en"
+          ],
+          "text": "Great experiment testing how good AIs are getting at very ambitious end-to-end coding tasks. Opus 4.7, in 14 hours, was able to build a software package that would take 2-17 weeks of human engineering. It cost $251.\n\nThe models are still not perfect, but are improving fast. epoch.ai/files/Mirror..."
+        },
+        "embed": {
+          "images": [
+            {
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreibwi4jbcdiuqzomiorq7ytfoasi23lob7aiwzdufhmzsghai2asmm",
+              "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreibwi4jbcdiuqzomiorq7ytfoasi23lob7aiwzdufhmzsghai2asmm",
+              "alt": "",
+              "aspectRatio": {
+                "height": 445,
+                "width": 899
+              }
+            },
+            {
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreieyorqtqutyahisdem3vqx47hepvhmevkbdhtnf37wqh5p6gjekhu",
+              "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreieyorqtqutyahisdem3vqx47hepvhmevkbdhtnf37wqh5p6gjekhu",
+              "alt": "",
+              "aspectRatio": {
+                "height": 441,
+                "width": 886
+              }
+            },
+            {
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreie32obpm5uwgpun6qedbavmkq32eg3sjzobibvt4eg3kw3ymo5yqa",
+              "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreie32obpm5uwgpun6qedbavmkq32eg3sjzobibvt4eg3kw3ymo5yqa",
+              "alt": "",
+              "aspectRatio": {
+                "height": 726,
+                "width": 872
+              }
+            }
+          ],
+          "$type": "app.bsky.embed.images#view"
+        },
+        "bookmarkCount": 15,
+        "replyCount": 5,
+        "repostCount": 9,
+        "likeCount": 62,
+        "quoteCount": 0,
+        "indexedAt": "2026-06-26T16:00:28.271Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mp6b64tlfs22",
+        "cid": "bafyreichqigl3molzaqnzpscezkbld2skle2kit4c555he3x2rz7irqkk4",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-06-26T05:57:20.924Z",
+          "langs": [
+            "en"
+          ],
+          "reply": {
+            "parent": {
+              "cid": "bafyreiayotkif7nsnb3unvbjunstrcibxmaio4ynwgww54fgeyelvu44bm",
+              "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mp6b4qkrjc22"
+            },
+            "root": {
+              "cid": "bafyreiayotkif7nsnb3unvbjunstrcibxmaio4ynwgww54fgeyelvu44bm",
+              "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mp6b4qkrjc22"
+            }
+          },
+          "text": "Which one is Claude is pretty obvious. GLM-5.2 is a beast in some ways, but doesn't have the self-reflective persona of Claude, and isn't really into introspection (or a simulation thereof)."
+        },
+        "bookmarkCount": 0,
+        "replyCount": 2,
+        "repostCount": 1,
+        "likeCount": 21,
+        "quoteCount": 1,
+        "indexedAt": "2026-06-26T05:57:22.163Z",
+        "labels": []
+      },
+      "reply": {
+        "root": {
+          "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mp6b4qkrjc22",
+          "cid": "bafyreiayotkif7nsnb3unvbjunstrcibxmaio4ynwgww54fgeyelvu44bm",
+          "author": {
+            "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+            "handle": "emollick.bsky.social",
+            "displayName": "Ethan Mollick",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2024-09-07T14:28:46.419Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-06-26T05:56:34.498Z",
+            "embed": {
+              "$type": "app.bsky.embed.images",
+              "images": [
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 1135,
+                    "width": 1040
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreiekizrnsyutvxdemw5iuyx3n6xjm3n4qampqo5n7pp37nsyecuop4"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 565392
+                  }
+                },
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 819,
+                    "width": 890
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreig4pku466shmxvkbndlh4ezxqiyve7rq3hcuw55wtjj7rpmwzvfyy"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 1042594
+                  }
+                }
+              ]
+            },
+            "langs": [
+              "en"
+            ],
+            "text": "If you want to read an interesting AI thinking trace try \"I want you to suggest two poems that you think apply very well to the current state of GenAI models like you. Don’t just pick popular poems and back justify. Think hard about options first\" in GLM-5.2 & Opus 4.8 (very different personalities)"
+          },
+          "embed": {
+            "images": [
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreiekizrnsyutvxdemw5iuyx3n6xjm3n4qampqo5n7pp37nsyecuop4",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreiekizrnsyutvxdemw5iuyx3n6xjm3n4qampqo5n7pp37nsyecuop4",
+                "alt": "",
+                "aspectRatio": {
+                  "height": 1135,
+                  "width": 1040
+                }
+              },
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreig4pku466shmxvkbndlh4ezxqiyve7rq3hcuw55wtjj7rpmwzvfyy",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreig4pku466shmxvkbndlh4ezxqiyve7rq3hcuw55wtjj7rpmwzvfyy",
+                "alt": "",
+                "aspectRatio": {
+                  "height": 819,
+                  "width": 890
+                }
+              }
+            ],
+            "$type": "app.bsky.embed.images#view"
+          },
+          "bookmarkCount": 9,
+          "replyCount": 3,
+          "repostCount": 3,
+          "likeCount": 56,
+          "quoteCount": 2,
+          "indexedAt": "2026-06-26T05:56:38.065Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        },
+        "parent": {
+          "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mp6b4qkrjc22",
+          "cid": "bafyreiayotkif7nsnb3unvbjunstrcibxmaio4ynwgww54fgeyelvu44bm",
+          "author": {
+            "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+            "handle": "emollick.bsky.social",
+            "displayName": "Ethan Mollick",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "labels": [],
+            "createdAt": "2024-09-07T14:28:46.419Z"
+          },
+          "record": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-06-26T05:56:34.498Z",
+            "embed": {
+              "$type": "app.bsky.embed.images",
+              "images": [
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 1135,
+                    "width": 1040
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreiekizrnsyutvxdemw5iuyx3n6xjm3n4qampqo5n7pp37nsyecuop4"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 565392
+                  }
+                },
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 819,
+                    "width": 890
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreig4pku466shmxvkbndlh4ezxqiyve7rq3hcuw55wtjj7rpmwzvfyy"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 1042594
+                  }
+                }
+              ]
+            },
+            "langs": [
+              "en"
+            ],
+            "text": "If you want to read an interesting AI thinking trace try \"I want you to suggest two poems that you think apply very well to the current state of GenAI models like you. Don’t just pick popular poems and back justify. Think hard about options first\" in GLM-5.2 & Opus 4.8 (very different personalities)"
+          },
+          "embed": {
+            "images": [
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreiekizrnsyutvxdemw5iuyx3n6xjm3n4qampqo5n7pp37nsyecuop4",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreiekizrnsyutvxdemw5iuyx3n6xjm3n4qampqo5n7pp37nsyecuop4",
+                "alt": "",
+                "aspectRatio": {
+                  "height": 1135,
+                  "width": 1040
+                }
+              },
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreig4pku466shmxvkbndlh4ezxqiyve7rq3hcuw55wtjj7rpmwzvfyy",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreig4pku466shmxvkbndlh4ezxqiyve7rq3hcuw55wtjj7rpmwzvfyy",
+                "alt": "",
+                "aspectRatio": {
+                  "height": 819,
+                  "width": 890
+                }
+              }
+            ],
+            "$type": "app.bsky.embed.images#view"
+          },
+          "bookmarkCount": 9,
+          "replyCount": 3,
+          "repostCount": 3,
+          "likeCount": 56,
+          "quoteCount": 2,
+          "indexedAt": "2026-06-26T05:56:38.065Z",
+          "labels": [],
+          "$type": "app.bsky.feed.defs#postView"
+        }
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3mp6b4qkrjc22",
+        "cid": "bafyreiayotkif7nsnb3unvbjunstrcibxmaio4ynwgww54fgeyelvu44bm",
+        "author": {
+          "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+          "handle": "emollick.bsky.social",
+          "displayName": "Ethan Mollick",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreigq63ljumc43yx5eoxchrq75d72irea6ddcceedwmdttxebyowc3q",
+          "associated": {
+            "chat": {
+              "allowIncoming": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "labels": [],
+          "createdAt": "2024-09-07T14:28:46.419Z"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-06-26T05:56:34.498Z",
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "alt": "",
+                "aspectRatio": {
+                  "height": 1135,
+                  "width": 1040
+                },
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreiekizrnsyutvxdemw5iuyx3n6xjm3n4qampqo5n7pp37nsyecuop4"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 565392
+                }
+              },
+              {
+                "alt": "",
+                "aspectRatio": {
+                  "height": 819,
+                  "width": 890
+                },
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreig4pku466shmxvkbndlh4ezxqiyve7rq3hcuw55wtjj7rpmwzvfyy"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 1042594
+                }
+              }
+            ]
+          },
+          "langs": [
+            "en"
+          ],
+          "text": "If you want to read an interesting AI thinking trace try \"I want you to suggest two poems that you think apply very well to the current state of GenAI models like you. Don’t just pick popular poems and back justify. Think hard about options first\" in GLM-5.2 & Opus 4.8 (very different personalities)"
+        },
+        "embed": {
+          "images": [
+            {
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreiekizrnsyutvxdemw5iuyx3n6xjm3n4qampqo5n7pp37nsyecuop4",
+              "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreiekizrnsyutvxdemw5iuyx3n6xjm3n4qampqo5n7pp37nsyecuop4",
+              "alt": "",
+              "aspectRatio": {
+                "height": 1135,
+                "width": 1040
+              }
+            },
+            {
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreig4pku466shmxvkbndlh4ezxqiyve7rq3hcuw55wtjj7rpmwzvfyy",
+              "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreig4pku466shmxvkbndlh4ezxqiyve7rq3hcuw55wtjj7rpmwzvfyy",
+              "alt": "",
+              "aspectRatio": {
+                "height": 819,
+                "width": 890
+              }
+            }
+          ],
+          "$type": "app.bsky.embed.images#view"
+        },
+        "bookmarkCount": 9,
+        "replyCount": 3,
+        "repostCount": 3,
+        "likeCount": 56,
+        "quoteCount": 2,
+        "indexedAt": "2026-06-26T05:56:38.065Z",
+        "labels": []
+      }
+    }
+  ],
+  "cursor": "2026-06-26T05:56:34.498Z"
+}

@@ -1,0 +1,46 @@
+# IT News Scraper 설정
+# 상대경로는 프로젝트 루트 기준으로 해석됩니다.
+
+timezone: Asia/Seoul       # 날짜 버킷·다이제스트 표시 기준
+lookback_hours: 24         # 기본 수집 범위(--since로 오버라이드)
+output_dir: output
+state_db: state/seen.db
+
+request:
+  delay_seconds: [2.0, 6.0]      # 프로필 fetch 사이 랜덤 지연(초)
+  timeout_seconds: 30
+  retries: 3
+  retry_delay_seconds: 5
+  max_consecutive_failures: 3    # 한 소스가 연속 N회 실패 시 그 실행 동안 포기
+
+sources:
+  bluesky:
+    enabled: true
+    limit: 50
+    include_reposts: false
+    include_replies: false
+  rss:
+    enabled: true
+    max_entries: 20
+  threads:
+    enabled: true                # 공개 프로필(무인증)
+    headless: true
+  x:
+    enabled: true                # 쿠키 필요 — 없으면 자동 스킵(cookies/README.md 참고)
+    headless: true
+    cookie_file: cookies/x.json
+    delay_seconds: [4.0, 8.0]
+  linkedin:
+    enabled: false               # 기본 비활성화(안티봇·법적 리스크)
+    cookie_file: cookies/linkedin.json
+
+media:
+  download: true
+  dir: media                     # output/YYYY-MM-DD/media/
+  types: [image, gif]            # video는 URL+출처만 유지(용량)
+  max_bytes: 10485760            # 10MB 초과 스킵
+  timeout_seconds: 20
+
+digest:
+  excerpt_length: 200
+  top_n_per_topic: 10

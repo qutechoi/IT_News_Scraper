@@ -1,0 +1,19 @@
+# 민감 정보 — 절대 커밋 금지
+cookies/*.json
+
+# 런타임 산출물
+state/
+output/
+
+# 파이썬 / uv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+*.tmp
+
+# OS
+.DS_Store

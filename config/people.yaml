@@ -1,0 +1,106 @@
+# 수집 대상 인물 — 이름 + 플랫폼별 핸들(없으면 생략)
+# rss는 피드 URL, 나머지는 @ 없는 핸들.
+#
+# 검증 범례(주석): V=2026-07-04 라이브 검증 / K=유명 핸들 고신뢰(첫 실행 확인)
+#                  N-V=사용 전 검증 필요
+#
+# 함정: 아래 계정은 가짜/패러디이므로 실제 핸들 확인 전 추가 금지
+#   - pmarca.bsky.social (가짜), jeremyphoward.bsky.social (패러디)
+
+people:
+  - name: "Sam Altman"
+    x: sama                       # K
+    rss: https://blog.samaltman.com/posts.atom   # V
+
+  - name: "Andrej Karpathy"
+    x: karpathy                   # K
+    bluesky: karpathy.bsky.social # V(진위 확인 권장)
+    rss: https://karpathy.bearblog.dev/feed/      # V
+
+  - name: "Yann LeCun"
+    x: ylecun                     # K
+    threads: yannlecun            # N-V
+
+  - name: "Andrew Ng"
+    x: AndrewYNg                  # K
+
+  - name: "Demis Hassabis"
+    x: demishassabis              # K
+
+  - name: "Elon Musk"
+    x: elonmusk                   # K
+
+  - name: "Satya Nadella"
+    x: satyanadella               # K
+    threads: satyanadella         # N-V
+
+  - name: "Sundar Pichai"
+    x: sundarpichai               # K
+    threads: sundarpichai         # N-V
+
+  - name: "Jensen Huang"
+    # 개인 계정 없음 — NVIDIA 블로그로 대체
+    rss: https://blogs.nvidia.com/feed/           # N-V
+
+  - name: "Dario Amodei"
+    x: DarioAmodei                # N-V(드물게 게시), RSS 없음
+
+  - name: "Mark Zuckerberg"
+    threads: zuck                 # K
+
+  - name: "Simon Willison"
+    x: simonw                     # K
+    bluesky: simonwillison.net    # V
+    rss: https://simonwillison.net/atom/everything/   # V
+
+  - name: "swyx"
+    x: swyx                       # K
+    bluesky: swyx.io              # V
+
+  - name: "Mustafa Suleyman"
+    x: mustafasuleyman            # K
+
+  - name: "Aravind Srinivas"
+    x: AravSrinivas               # K
+
+  - name: "Paul Graham"
+    x: paulg                      # K
+    rss: http://www.aaronsw.com/2002/feeds/pgessays.rss   # V
+
+  - name: "Guillermo Rauch"
+    x: rauchg                     # K
+    rss: https://rauchg.com/feed  # N-V(429 관측)
+
+  - name: "Ethan Mollick"
+    x: emollick                   # K
+    bluesky: emollick.bsky.social # V
+    rss: https://www.oneusefulthing.org/feed      # V
+
+  - name: "Gary Marcus"
+    x: GaryMarcus                 # K
+    bluesky: garymarcus.bsky.social               # V
+
+  - name: "Nathan Lambert"
+    x: natolambert                # K
+    bluesky: natolambert.bsky.social              # V
+    rss: https://www.interconnects.ai/feed        # V
+
+  # --- 한국어 AI 큐레이션 (Threads 전용, 사용자 지정) ---
+  - name: "CHOI"
+    threads: choi.openai          # V(한국 최대 AI Threads 채널·팔로워 26만+)
+
+  - name: "itsshibaai"
+    threads: itsshibaai           # V(실존 확인, 6건 수집)
+
+  # --- RSS 전용 추가 블로그(V) ---
+  - name: "Chip Huyen"
+    rss: https://huyenchip.com/feed.xml           # V
+
+  - name: "Lilian Weng"
+    rss: https://lilianweng.github.io/index.xml   # V
+
+  - name: "Sebastian Raschka"
+    rss: https://magazine.sebastianraschka.com/feed   # V
+
+  - name: "Stratechery (Ben Thompson)"
+    rss: https://stratechery.com/feed/            # V

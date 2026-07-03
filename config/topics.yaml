@@ -1,0 +1,121 @@
+# 키워드 기반 주제 분류 규칙 (멀티라벨, 0개 매칭 시 fallback)
+# 영문 키워드는 단어경계 매칭, 한글 키워드는 부분문자열 매칭, 대소문자 무시.
+
+fallback: general
+fallback_label_ko: "일반"
+
+topics:
+  - key: ai_llm
+    label_ko: "AI/LLM"
+    keywords:
+      - llm
+      - gpt
+      - claude
+      - gemini
+      - llama
+      - language model
+      - transformer
+      - agi
+      - inference
+      - fine-tun
+      - rag
+      - agent
+      - openai
+      - anthropic
+      - deepmind
+      - 인공지능
+      - 언어모델
+      - 에이전트
+      - 추론
+      - 프롬프트
+
+  - key: semiconductor
+    label_ko: "반도체"
+    keywords:
+      - nvidia
+      - tsmc
+      - gpu
+      - chip
+      - semiconductor
+      - hbm
+      - cuda
+      - asic
+      - foundry
+      - wafer
+      - 반도체
+      - 엔비디아
+      - 파운드리
+
+  - key: big_tech
+    label_ko: "빅테크"
+    keywords:
+      - google
+      - microsoft
+      - apple
+      - meta
+      - amazon
+      - tesla
+      - antitrust
+      - earnings
+      - 구글
+      - 마이크로소프트
+      - 애플
+      - 메타
+      - 아마존
+
+  - key: startup_funding
+    label_ko: "스타트업/투자"
+    keywords:
+      - funding
+      - series a
+      - series b
+      - seed round
+      - valuation
+      - ipo
+      - acquisition
+      - venture capital
+      - 스타트업
+      - 투자
+      - 인수
+      - 상장
+
+  - key: dev_tools
+    label_ko: "개발 도구"
+    keywords:
+      - github
+      - vs code
+      - copilot
+      - sdk
+      - open source
+      - framework
+      - typescript
+      - 오픈소스
+      - 개발자
+      - 라이브러리
+
+  - key: policy_regulation
+    label_ko: "정책/규제"
+    keywords:
+      - regulation
+      - ai act
+      - policy
+      - copyright
+      - lawsuit
+      - antitrust
+      - 규제
+      - 정책
+      - 저작권
+      - 소송
+
+  - key: research
+    label_ko: "연구"
+    keywords:
+      - paper
+      - arxiv
+      - benchmark
+      - dataset
+      - state of the art
+      - sota
+      - 논문
+      - 벤치마크
+      - 데이터셋
