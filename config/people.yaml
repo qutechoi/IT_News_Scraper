@@ -69,7 +69,7 @@ people:
 
   - name: "Guillermo Rauch"
     x: rauchg                     # K
-    rss: https://rauchg.com/feed  # N-V(429 관측)
+    # rss: https://rauchg.com/feed  # 2026-07-04 제외: HTTP 404 (이전 429 관측) — 피드 주소 바뀐 듯, X로 충분히 수집됨
 
   - name: "Ethan Mollick"
     x: emollick                   # K
@@ -77,11 +77,11 @@ people:
     rss: https://www.oneusefulthing.org/feed      # V
 
   - name: "Gary Marcus"
-    x: GaryMarcus                 # K
+    # x: GaryMarcus               # 2026-07-04 제외: GraphQL·DOM 모두 0건(구조 변경/차단 의심) — Bluesky로 대체
     bluesky: garymarcus.bsky.social               # V
 
   - name: "Nathan Lambert"
-    x: natolambert                # K
+    # x: natolambert              # 2026-07-04 제외: GraphQL·DOM 모두 0건(구조 변경/차단 의심) — Bluesky·RSS로 대체
     bluesky: natolambert.bsky.social              # V
     rss: https://www.interconnects.ai/feed        # V
 
